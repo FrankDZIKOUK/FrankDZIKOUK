@@ -16,7 +16,7 @@
 
 I am a student in applied mathematics at **École Polytechnique** and in the **M2MO** master (*Modélisation Aléatoire*, ex-DEA Laure Elie, Université Paris Cité), one of France's research masters in stochastic modelling and quantitative finance.
 
-I enjoy problems where rigorous probability meets live market questions: stochastic volatility, derivatives pricing and hedging, simulation, and extreme risk. I am aiming for a career in **quantitative research**, with a particular interest in **electronic market making**.
+I enjoy problems where rigorous probability meets live market questions: stochastic volatility, derivatives pricing and hedging, simulation, and extreme risk. I am aiming for a career in **quantitative research**.
 
 ### Education
 
